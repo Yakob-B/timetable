@@ -1,0 +1,10 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_daily_tasks"
+        android:icon="@android:drawable/ic_menu_agenda"
+        android:title="Daily Tasks" />
+    <item
+        android:id="@+id/nav_timetable"
+        android:icon="@android:drawable/ic_menu_my_calendar"
+        android:title="Timetable" />
+</menu>
